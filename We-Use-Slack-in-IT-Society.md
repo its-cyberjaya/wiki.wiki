@@ -1,6 +1,8 @@
 In IT Society, our default mode of communication is Slack. Unlike WhatsApp and Facebook, Slack is made and optimised for organisations. 
 
-Slack can be installed on your phone and PC. [Please do so ASAP.](https://slack.com/downloads)
+Please install Slack on your phone and PC. [Download here.](https://slack.com/downloads)
+
+Also, stay active on Slack. Whether it's by chit chatting in #random, or join a meal in #topic-makan, or talk about Google/Android stuff in #topic-google, your presence and activity on Slack will help you to get noticed by different heads and community managers in IT Society, and get looped in for events, and even promoted to high committee.
 
 ## Joining Channels
 
