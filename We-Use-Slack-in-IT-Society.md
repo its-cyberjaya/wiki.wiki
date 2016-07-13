@@ -1,6 +1,6 @@
-Welcome to IT Society. You are invited to this Slack team, thus you are 
+In IT Society, our default mode of communication is Slack. Unlike WhatsApp and Facebook, Slack is made and optimised for organisations. 
 
-In IT Society, our default mode of communication is Slack. Unlike WhatsApp and Facebook, Slack is made for organisation's use.
+Slack can be installed on your phone and PC. [Please do so ASAP.](https://slack.com/downloads)
 
 ## Joining Channels
 
