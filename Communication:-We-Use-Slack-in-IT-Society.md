@@ -1,4 +1,4 @@
-In IT Society, our default mode of communication is Slack. Unlike WhatsApp and Facebook, Slack is made and optimised for organisations. 
+In IT Society, our primary mode of communication is Slack. Unlike WhatsApp and Facebook, Slack is made and optimised for organisations. 
 
 Please install Slack on your phone and PC. [Download here.](https://slack.com/downloads)
 
